@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" xml:lang="en">
 <head>
+<title>LoginPage of SBI Application</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body {font-family: Arial, Helvetica, sans-serif;}
@@ -129,7 +130,7 @@ span.psw {
 
 <h2>Modal Login Form</h2>
 
-<button onclick="document.getElementById('id01').style.display='block'" style="width:auto;">Login</button>
+<button onclick="document.getElementById('id01').style.display='block'" style="width:auto;">Sign in</button>
 
 <div id="id01" class="modal">
   
